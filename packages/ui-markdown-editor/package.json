@@ -7,7 +7,7 @@
     "@accordproject/markdown-html": "0.16.5",
     "@accordproject/markdown-pdf": "0.16.5",
     "@accordproject/markdown-slate": "0.16.5",
-    "@accordproject/markdown-transform": "0.16.5",
+    "@accordproject/markdown-transform": "0.16.25",
     "@babel/runtime": "^7.10.3",
     "image-extensions": "^1.1.0",
     "is-hotkey": "^0.1.6",
